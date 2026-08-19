@@ -1,1 +1,267 @@
+Build a premium personal portfolio website for Suresh Kumar Munuswamy, a Lead Product Designer and UX Strategist with 11+ years of UX experience and 15+ years in IT.
 
+The website should position Suresh as a senior enterprise/product designer who solves complex business problems through UX strategy, product design, user research, interaction design, design systems, prototyping, and usability testing.
+
+IMPORTANT:
+Do not create a generic designer portfolio.
+Do not invent projects, metrics, clients, achievements, testimonials, or case-study content.
+Use only the content and images provided in this prompt and the attached assets.
+Do not fabricate UI screenshots.
+Use the attached project screenshots as the actual portfolio visuals.
+
+DESIGN DIRECTION:
+
+Create a dark premium, modern enterprise UX portfolio.
+
+Visual style:
+- Minimal
+- Sophisticated
+- Professional
+- Strong typography
+- Spacious layout
+- White background
+- Very light lavender/lilac sections
+- Deep purple as the primary accent
+- Subtle borders
+- Soft rounded cards
+- Minimal shadows
+- Strong visual hierarchy
+- No excessive gradients
+- No glassmorphism
+- No excessive animations
+- No flashy developer-style effects
+
+Use the visual language of the attached resume as inspiration:
+- Black/lavender palette
+- Clean enterprise aesthetic
+- Rounded cards
+- Strong metric typography
+- Minimal iconography
+
+The website must feel appropriate for a Lead Product Designer applying to enterprise companies, consulting firms, fintech, telecom, and technology companies.
+
+TYPOGRAPHY:
+Use a modern professional sans-serif typeface.
+Prioritize readability and hierarchy.
+Large bold headline.
+Medium-weight body text.
+Avoid decorative fonts.
+
+
+
+
+HOMEPAGE STRUCTURE:
+
+SECTION 1 — HERO
+
+Eyebrow:
+LEAD PRODUCT DESIGNER
+
+Headline:
+Designing intuitive experiences.
+Solving complex enterprise problems.
+
+Supporting text:
+Lead Product Designer with 11+ years of UX experience (15+ years in IT), driving enterprise digital transformation across Telecom, Banking, Insurance, and Manufacturing.
+
+Buttons:
+View My Work
+Download Resume
+
+Right side:
+Use the attached professional photograph of Suresh.
+Do not generate a replacement portrait.
+Place the attached HFI Certified User Experience Analyst (CXA™) badge subtly near the photograph.
+
+SECTION 2 — IMPACT METRICS
+
+Create three large horizontal metric cards.
+
+CARD 1:
+20+
+Enterprise Products & Modules
+Across 4+ Industry Domains
+
+CARD 2:
+35%
+Reduced Order Creation Time
+ROI • Saved 15 SAR / Agent
+
+CARD 3:
+4+ Years
+Leading STC B2C Digital Transformation
+300+ Screens Delivered
+
+Make the metric number visually dominant.
+
+SECTION 3 — ABOUT
+
+Heading:
+ABOUT ME
+
+Content:
+I help enterprises simplify complex workflows and turn business requirements into intuitive, scalable digital experiences.
+
+My work spans UX strategy, product design, user research, interaction design, design systems, and usability testing—working closely with product, engineering, and business teams from discovery through delivery.
+
+Display the following as expertise tags:
+
+UX Strategy
+Product Design
+User Research
+Information Architecture
+Interaction Design
+Design Systems
+Prototyping
+Usability Testing
+UX Leadership
+
+SECTION 4 — FEATURED WORK
+
+Heading:
+SELECTED WORK
+
+Show three large project cards.
+
+PROJECT 01:
+STC B2C Digital Transformation
+
+Category:
+Telecom • Enterprise UX • Digital Transformation
+
+Description:
+Redesigning complex B2C order management experiences across Prepaid, Postpaid, and Landline services.
+
+Impact:
+35% reduction in order creation time • 300+ screens
+
+Use the attached STC project images.
+
+CTA:
+View Case Study
+
+PROJECT 02:
+Corporate Banking
+
+Category:
+Banking • Enterprise UX • Interaction Design
+
+Description:
+Designing intuitive experiences for complex corporate banking workflows across enterprise platforms.
+
+Impact:
+Workflow Optimization • Research • Usability Testing
+
+Use the attached banking project images.
+
+CTA:
+View Case Study
+
+PROJECT 03:
+Money Manager
+
+Category:
+FinTech • Product Design • User Research
+
+Use the actual project description and visuals from the attached portfolio assets.
+Do not invent project details.
+Use the attached Money Manager images.
+
+CTA:
+View Case Study
+
+SECTION 5 — SELECTED CLIENTS
+
+Heading:
+SELECTED CLIENTS & PROJECTS
+
+Display the attached logos in a clean horizontal logo strip:
+
+STC
+GOSI
+Infosys Finacle
+Jotun
+Citi
+3M
+SAP
+
+Do not create fake client testimonials.
+Do not add claims such as "Trusted by" unless supported by the source material.
+
+SECTION 6 — FINAL CTA
+
+Heading:
+Let's build meaningful experiences together.
+
+Supporting text:
+Open to Lead Product Design, Lead UX, and UX Leadership opportunities.
+
+CTA:
+Let's Connect
+
+Include:
+Email
+LinkedIn
+Download Resume
+
+RESPONSIVE DESIGN:
+
+Desktop:
+- Wide centered container
+- Spacious layout
+- Hero split layout
+- Three metric cards
+- Three project cards
+
+Tablet:
+- Preserve hierarchy
+- Reduce spacing
+- Maintain two-column layouts where appropriate
+
+Mobile:
+- Single-column layout
+- Large readable typography
+- Full-width CTAs
+- Horizontally scrollable or stacked metric cards
+- Project cards stacked vertically
+- Simplified navigation with hamburger menu
+
+INTERACTION:
+
+Use subtle hover effects.
+Project cards can slightly elevate on hover.
+Buttons can have subtle transitions.
+Do not use excessive animations.
+
+ACCESSIBILITY:
+
+Use semantic HTML.
+Ensure strong text contrast.
+Use descriptive alt text.
+Keyboard accessible navigation.
+Visible focus states.
+Responsive typography.
+
+TECHNICAL:
+
+Create reusable React components.
+Keep project data separate from presentation components.
+Use clean component structure.
+Make all navigation links functional.
+Use placeholder routes for case studies if the detailed case-study pages are not yet created.
+Make it easy to add additional case studies later.
+
+MOST IMPORTANT:
+The homepage should immediately communicate:
+1. Seniority
+2. Enterprise UX expertise
+3. Product thinking
+4. Business impact
+5. STC transformation experience
+6. Quality of visual design
+
+Do not make the website look like a template.
+Do not add unnecessary sections.
+Do not fill empty space with generic UX quotes.
+Do not use stock imagery.
+Do not invent statistics.
